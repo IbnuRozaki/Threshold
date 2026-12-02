@@ -1,0 +1,16 @@
+[semua] genuine=1208 impostor=7570
+   jarak genuine rata-rata=0.263 (maks 0.499) | impostor rata-rata=0.639 (min 0.436)
+   pada threshold 0.60: FAR=0.2802 FRR=0.0000
+   EER ~ 0.47% pada threshold ~ 0.484
+
+[LK] genuine=865 impostor=3600
+   jarak genuine rata-rata=0.237 (maks 0.499) | impostor rata-rata=0.610 (min 0.436)
+   pada threshold 0.60: FAR=0.4297 FRR=0.0000
+   EER ~ 0.58% pada threshold ~ 0.475
+
+[HJ] genuine=343 impostor=360
+   jarak genuine rata-rata=0.328 (maks 0.497) | impostor rata-rata=0.642 (min 0.457)
+   pada threshold 0.60: FAR=0.1944 FRR=0.0000
+   EER ~ 1.00% pada threshold ~ 0.484
+
+CATATAN: hanya beberapa orang & satu sesi per orang -> hasil eksploratif, bukan dasar tunggal threshold final.

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Ekstraksi Face Descriptor</title>
+  <script src="https://cdn.jsdelivr.net/npm/@vladmandic/face-api/dist/face-api.js"></script>
+<link rel=stylesheet href=extract.css></head>
+<body>
+  <h3>Ekstraksi Face Descriptor (face-api.js)</h3>
+  <p>Pilih folder <b>data/raw</b> (isi: folder per siswa, file <code>cahaya_sudut_no.jpg</code>)</p>
+  <label>Stride (ambil tiap N foto per siswa): <input type="number" id="stride" value="8" min="1" style="width:60px"></label><br>
+  <input type="file" id="folder" webkitdirectory multiple accept="image/*">
+  <button id="unduh" disabled>Unduh descriptors.json</button>
+  <canvas id="preview" style="max-width:320px;display:block;margin:8px 0"></canvas>
+  <pre id="log"></pre>
+  <script src="extract.js"></script>
+</body>
+</html>
